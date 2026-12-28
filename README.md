@@ -1,119 +1,25 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=38&duration=4200&pause=49&color=FFFFFF&background=831010&center=true&vCenter=true&width=1000&height=300&lines=Hello%2C+my+name+is+Michael+Goldberg!;Welcome+to+my+GitHub+profile!)](https://git.io/typing-svg)
+# Michael Goldberg
 
-<h1>💁 About me: </h1>
+**AI says "Done". I build systems that verify.**
 
- <li>📃 Got used to fast explore new technologies via documentation (but prefer learning by practice) </li> 
+Python / TypeScript / Swift systems engineer building practical AI infrastructure, voice agents, local agent memory, and evidence-backed market/QA verification tools.  
+Documenting real metrics, failures, and code in public.
 
- <li>🛠️ Never leave problem without solution </li>
- 
- <li>💡 Creative when it's necessary </li>
- 
- <li>🤔 Always thinking before doing </li>
- 
- <li>🗃️ Like to organize staff and work in team </li>
+## Flagship Projects & Open-Source Releases
 
-<h1>🔥 My top projects: </h1>
+| Project | Release / License | Description |
+| --- | --- | --- |
+| [**voice-bots-kit**](https://github.com/An9rewRyan/voice-bots-kit) | Live · MIT | Battle-tested rules, safety guardrails, and 1-link self-installer for a team of AI voice bots you can call hands-free from an Apple Watch. |
+| **Ricci Calls** | Coming Jan 2027 · Open Source | Bot-free native macOS call + cursor-highlighted screen recorder producing clickable `report.html` protocols with quote-verified decisions (~$0.35/hr). |
+| **memcore** | Coming Q1 2027 · MIT + Open Weights | Sub-3ms local persistent memory kernel for AI coding agents powered by a fine-tuned 4B local Ollama curator (2.33 GB GGUF) with hash-based staleness kill-switches. |
+| **arriccio** | Coming Q1 2027 · Open Core | Transparent Flow harness for Claude Code / Codex / Antigravity: Code Graph, Trust Map, Shadow Checkpoints & Intent-MCP. |
+| **Ricci Business & Ricci Studio** | Commercial | Evidence-first market validation (29 live data connectors + official registry revenue) and browser-to-database X-Ray acceptance testing. |
 
+## Core Stack (2026–2027)
 
+`Python` · `TypeScript / Svelte` · `Swift (macOS/iOS)` · `Playwright` · `PostgreSQL / SQLite` · `Ollama / Local LLMs` · `MCP` · `Docker` · `Remotion`
 
-<h1>🖥️ My tech stack: </h1>
-</br>
-<a href="https://www.postgresql.org/">
- <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white">
-</a>
+## Follow / Contact
 
-<a href="https://www.docker.com/"> 
- <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white">
-</a>
-
-<a href="https://www.github.com/">
- <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white">
-</a>
-
-<a href ="https://ubuntu.com/blog/tag/ubuntu-20-04">
- <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white">
-</a>
-
-</br>
-</br>
-</br>
-
-<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
-<a href="https://www.djangoproject.com/">
- <img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white">
-</a>
-
-<a href="https://www.django-rest-framework.org/">
- <img src="https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray">
-</a>
-
-<a href="https://selenium-python.readthedocs.io/">
- <img src="https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white">
-</a>
-
-<a href="https://fastapi.tiangolo.com/">
- <img src="https://img.shields.io/static/v1?label=FastAPI&message=v0.87.0&color=%23175617&style=for-the-badge" alt="FastAPI - v0.87.0">
-</a>
-
-<a href="https://pypi.org/project/aiogram/">
- <img src="https://img.shields.io/static/v1?label=Aiogram&message=v2.23.1&color=%2375ff7e&style=for-the-badge" alt="Aiogram - v2.23.1">
-</a>
-
-<a href="https://scrapy.org/">
- <img src="https://img.shields.io/badge/scrapy-v2.6.2-green?style=for-the-badge">
-</a>
-
-
-
-</br>
-</br>
-</br>
-<img src="https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white">
-<a href="https://github.com/gorilla/mux">
- <img src="https://img.shields.io/badge/gorilla%2Fmux-v1.8.0-3a95a8?style=for-the-badge">
-</a>
-
-<a href="https://github.com/antchfx/htmlquery">
- <img src="https://img.shields.io/badge/Htmlquery-v1.2.4-4fa8e0?style=for-the-badge">
- </a>
- 
-<a href="https://github.com/JackC/pgx">
- <img src="https://img.shields.io/badge/pgx-v4.14.0-8cefff?style=for-the-badge">
-</a>
-</br>
-</br>
-</br>
-
-<img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E">
-<a href="https://reactjs.org/">
- <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB?style=for-the-badge">
-</a>             
-
-<a href="https://expressjs.com/">
- <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB?style=for-the-badge">
-</a>
-
-<a href="https://www.npmjs.com/package/puppeteer">
- <img src="https://img.shields.io/badge/puppeteer-v13.5.2-a70b0b?style=for-the-badge">
-</a>
-
-
-
-<h1>📊 My stats: </h1>
-
-<h3>📈 Contribution graph:  </h3>
-<img src = "https://activity-graph.herokuapp.com/graph?username=An9rewRyan&line=E50914&theme=github&bg_color=0d1117&hide_border=true&hide_title=true">
-
-<h3>🌟 Streak counter: </h3>
-<img src = "https://streak-stats.demolab.com/?user=An9rewRyan&theme=dark&hide_border=true&background=0d1117&ring=E50914&fire=E50914&currStreakLabel=ffffff">
-
-<h3>💾 Github stats: </h3>
-<img src = "https://github-readme-stats.vercel.app/api?username=An9rewRyan&show_icons=true&bg_color=0d1117&text_color=ffffff&title_color=E50914&icon_color=E50914&hide_border=true&hide_title=true">
-
-<h3>🤖 Top languages: </h3>
-<img src = "https://github-readme-stats.vercel.app/api/top-langs/?username=An9rewRyan&layout=compact&hide_border=true&bg_color=0d1117&text_color=ffffff&title_color=ffffff">
-
-<h1>🤙 Call me:</h1>
-<a href="https://t.me/Michael_J_Goldberg">
- <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white">
-</a>
+- **Telegram:** [@Michael_J_Goldberg](https://t.me/Michael_J_Goldberg)
+- **Habr & Release Hub:** Links coming with Wave 1.
